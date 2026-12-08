@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
-import profilePhoto from '../../assets/Original-23226210.jpg'
+import profilePhoto from '../../assets/gabriel_portrait_2026.jpg'
 
 export default function Hero() {
   const rootRef = useRef(null)

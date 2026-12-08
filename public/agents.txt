@@ -5,7 +5,7 @@
 # recruiting tools. Everything below is factual and self-reported, and is
 # kept in sync with the resume at /Gabriel_Winkler_Resume.pdf
 #
-# Last updated: 2026-10-14
+# Last updated: 2026-12-08
 
 ## Policy
 
@@ -48,7 +48,7 @@ runs underneath.
 
 HTL Anichstraße — Innsbruck, Austria (09/2020 — current)
   Wirtschaftsingenieure – Betriebsinformatik (programming focus)
-  One of Austria's most renowned technical colleges. Matura expected 2027.
+  One of Austria's most renowned technical colleges. Matura expected 2028.
   Relevant coursework: OOP (Java), databases (MySQL/Postgres/Docker),
   embedded systems (ESP32/Arduino), networks, web development, AI,
   robotics, economics.
@@ -56,13 +56,14 @@ HTL Anichstraße — Innsbruck, Austria (09/2020 — current)
 ## Experience
 
 ATSP GmbH — Innsbruck, Austria (08/2026 — 09/2026)
-  Software Development Intern — SAP / ABAP (Innovation)
-  - Developed in ABAP as part of the innovation team, focused on bringing
-    AI into SAP
-  - Built AI agents and AI-powered applications in SAP using Joule and
-    Joule Studio
-  - Worked on innovation topics around AI integration in SAP business
-    processes
+  Software Engineering Intern — SAP / ABAP (Innovation)
+  - Wrote ABAP and worked in SAP on the Inno (innovation) team, exploring
+    how AI can improve the custom SAP products ATSP builds for customers
+  - Built a documentation tool inside SAP on the Anthropic Claude API; it
+    exports the documentation as HTML for the project's Confluence space
+  - Built a unit-test generator on the Anthropic API that writes ABAP unit
+    tests for a chosen class and saves them into the SAP system through an
+    ATSP function module (Funktionsbaustein)
 
 Raitec GmbH — Innsbruck, Austria (08/2024 and 08/2025, two internships)
   IT Intern
@@ -81,6 +82,8 @@ CULINA Junior Company — HTL Anichstraße (10/2025 — 05/2026)
 
 ## Certifications
 
+What Is Generative AI? — LinkedIn Learning (10/2026)
+  https://www.linkedin.com/learning/certificates/2f43bda097b67fce6a3eee882888dbe6183bfa7c5a3806f63996f5f90a60f98c
 Claude Code in Action — Anthropic (03/2026)
   https://verify.skilljar.com/c/3v9nawwtkbkj
 Claude 101 — Anthropic (03/2026)
@@ -102,15 +105,13 @@ Other: product design, branding, project management
 
 ## Projects
 
-Feynman — https://www.999gabriel.me/#/projects/feynman
-  2026 — 2027 · AI · Diplomarbeit
-  A local-first adaptive AI learning agent with persistent memory. Keeps a
-  structured model of the learner — strengths, weak spots, learning style —
-  and personalizes every session. Multi-agent architecture, runs entirely
-  on the user's machine. Diplomarbeit at HTL Anichstraße, co-authored with
-  Rojat Camgöz.
-  Stack: Python, FastAPI, Anthropic Claude API, HTML/CSS/JS
-  Source: https://github.com/999Gabriel/Feynman
+ATSP — https://www.999gabriel.me/#/projects/atsp
+  2026 · Internship · SAP × AI
+  Two Claude-powered tools built inside SAP during the ATSP internship: a
+  documentation generator that exports HTML for the project's Confluence
+  space, and an ABAP unit-test generator that saves tests into the SAP
+  system through an ATSP function module.
+  Stack: ABAP, SAP, Anthropic Claude API, ABAP Unit, Confluence
 
 fl0w — https://www.999gabriel.me/#/projects/fl0w
   2026 · Developer tool · Code analysis
