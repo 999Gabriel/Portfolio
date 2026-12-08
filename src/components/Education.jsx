@@ -1,5 +1,11 @@
 const CERTS = [
   {
+    name: 'What Is Generative AI?',
+    sub: 'LinkedIn Learning · Certificate of Completion',
+    img: '/certs/generative-ai.png',
+    href: 'https://www.linkedin.com/learning/certificates/2f43bda097b67fce6a3eee882888dbe6183bfa7c5a3806f63996f5f90a60f98c',
+  },
+  {
     name: 'Claude Code in Action',
     sub: 'Anthropic · Certificate of Completion',
     img: '/certs/claude-code-in-action.png',
@@ -33,12 +39,12 @@ export default function Education() {
       <div className="list">
         <div className="row">
           <div>
-            <div className="row-name" style={{ fontFamily: 'var(--ff-serif)', textTransform: 'none', letterSpacing: 0, fontSize: 'clamp(1.4rem, 2.6vw, 2rem)' }}>
+            <div className="row-name" style={{ fontFamily: 'var(--ff-text)', textTransform: 'none', letterSpacing: 0, fontSize: 'clamp(1.4rem, 2.6vw, 2rem)' }}>
               HTL Anichstraße
             </div>
             <div className="row-note">Wirtschaftsingenieure · Informatik — one of Austria’s most renowned technical colleges</div>
           </div>
-          <span className="row-year">Matura 2027</span>
+          <span className="row-year">Matura 2028</span>
         </div>
       </div>
 

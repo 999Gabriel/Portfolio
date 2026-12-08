@@ -1,6 +1,6 @@
 const ENTRIES = [
   {
-    date: '2021 — 2027',
+    date: '2021 — 2028',
     role: 'Student',
     org: 'HTL Anichstraße — one of Austria’s most renowned technical colleges',
   },
@@ -18,6 +18,11 @@ const ENTRIES = [
     date: 'Oct 2025 — May 2026',
     role: 'Co-founder',
     org: 'CULINA Junior Company',
+  },
+  {
+    date: 'Aug — Sep 2026',
+    role: 'Software engineer intern',
+    org: 'ATSP Innsbruck — ABAP & AI innovation in SAP',
   },
 ]
 

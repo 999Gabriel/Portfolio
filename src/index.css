@@ -1,6 +1,6 @@
 /* ============================================================
    GABRIEL WINKLER — portfolio
-   Pure minimalism. White · serif · a lot of nothing.
+   Pure minimalism. Lapis blue · handwriting · a lot of nothing.
    ============================================================ */
 
 @font-face {
@@ -24,17 +24,39 @@
   font-style: normal;
   font-display: swap;
 }
+/* Gaber — Gabriel's own handwriting, traced from his pen strokes.
+   The text face for the whole site. Source + build script: /gaber-font */
+@font-face {
+  font-family: 'Gaber';
+  src: url('/fonts/Gaber-Regular.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Gaber';
+  src: url('/fonts/Gaber-Italic.woff2') format('woff2');
+  font-weight: 400; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: 'Gaber';
+  src: url('/fonts/Gaber-Bold.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Gaber';
+  src: url('/fonts/Gaber-BoldItalic.woff2') format('woff2');
+  font-weight: 700; font-style: italic; font-display: swap;
+}
 
 :root {
-  --bg:     #FCFBF8;
-  --ink:    #17140F;
-  --muted:  rgba(23, 20, 15, 0.56);
-  --faint:  rgba(23, 20, 15, 0.34);
-  --line:   rgba(23, 20, 15, 0.12);
+  --bg:     #15226E;   /* lapis lazuli, just the deep blue */
+  --ink:    #FFFFFF;
+  --muted:  rgba(255, 255, 255, 0.64);
+  --faint:  rgba(255, 255, 255, 0.42);
+  --line:   rgba(255, 255, 255, 0.16);
 
   --ff-display: 'Balboa', 'Oswald', 'Arial Narrow', sans-serif;
   --ff-bold:    'Balboa Fill', 'Balboa', 'Oswald', sans-serif;
-  --ff-serif:   'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --ff-text:    'Gaber', 'Cormorant Garamond', Georgia, serif;
   --ff-script:  'Shadow Light', 'Cormorant Garamond', cursive;
 
   --pad:  clamp(1.5rem, 6vw, 6rem);
@@ -48,7 +70,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--ff-serif);
+  font-family: var(--ff-text);
   font-weight: 400;
   font-size: clamp(1.05rem, 1.35vw, 1.3rem);
   line-height: 1.5;
@@ -98,7 +120,7 @@ ul { list-style: none; }
 /* small section label */
 .slabel {
   display: block;
-  font-family: var(--ff-serif);
+  font-family: var(--ff-text);
   font-size: 0.95rem;
   letter-spacing: 0.26em;
   text-transform: uppercase;
@@ -119,10 +141,9 @@ ul { list-style: none; }
   gap: clamp(1.25rem, 3vw, 2.25rem);
   padding: clamp(1.5rem, 3vh, 2.25rem) max(var(--pad), env(safe-area-inset-right))
            clamp(1.5rem, 3vh, 2.25rem) max(var(--pad), env(safe-area-inset-left));
-  font-family: var(--ff-serif);
+  font-family: var(--ff-text);
   font-size: 1.05rem;
-  mix-blend-mode: difference;
-  color: #fff;
+  color: var(--ink);
 }
 .nav a, .nav button {
   opacity: 0.85;
@@ -165,7 +186,7 @@ ul { list-style: none; }
   width: clamp(104px, 12vw, 150px);
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  filter: grayscale(1) contrast(1.02);
+  object-position: 50% 30%;
   margin-top: clamp(0.5rem, 2vh, 1.5rem);
 }
 
@@ -195,7 +216,7 @@ ul { list-style: none; }
 .cert-thumb {
   aspect-ratio: 4 / 3;
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--bg);
   display: flex; align-items: center; justify-content: center;
   overflow: hidden;
   transition: transform 0.5s var(--ease);
@@ -208,7 +229,7 @@ ul { list-style: none; }
 }
 .cert:hover .cert-thumb { transform: translateY(-3px); }
 .cert:hover .cert-thumb img { filter: none; }
-.cert-name { margin-top: 0.85rem; font-family: var(--ff-serif); font-size: 1.1rem; color: var(--ink); }
+.cert-name { margin-top: 0.85rem; font-family: var(--ff-text); font-size: 1.1rem; color: var(--ink); }
 .cert-sub  { font-size: 0.9rem; color: var(--faint); }
 
 /* ============================================================
@@ -240,14 +261,14 @@ ul { list-style: none; }
   transition: color 0.3s var(--ease), transform 0.3s var(--ease);
 }
 .work-name:hover .work-name-txt { color: var(--ink); transform: translateX(0.4rem); }
-.work-name-year { font-family: var(--ff-serif); font-size: 0.95rem; color: var(--faint); white-space: nowrap; }
+.work-name-year { font-family: var(--ff-text); font-size: 0.95rem; color: var(--faint); white-space: nowrap; }
 
 .work-preview {
   position: sticky;
   top: 16vh;
   aspect-ratio: 4 / 3;
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--bg);
   overflow: hidden;
 }
 .work-shot {
@@ -291,11 +312,11 @@ a.row:hover { opacity: 0.55; }
   line-height: 1;
   letter-spacing: 0.02em;
 }
-.row-note { margin-top: 0.5rem; font-family: var(--ff-serif); font-size: 1.05rem; color: var(--muted); }
-.row-year { font-family: var(--ff-serif); font-size: 1rem; color: var(--faint); white-space: nowrap; flex-shrink: 0; }
+.row-note { margin-top: 0.5rem; font-family: var(--ff-text); font-size: 1.05rem; color: var(--muted); }
+.row-year { font-family: var(--ff-text); font-size: 1rem; color: var(--faint); white-space: nowrap; flex-shrink: 0; }
 
 .path .row-name {
-  font-family: var(--ff-serif);
+  font-family: var(--ff-text);
   text-transform: none;
   font-weight: 500;
   font-size: clamp(1.2rem, 2.2vw, 1.6rem);
@@ -322,7 +343,7 @@ a.row:hover { opacity: 0.55; }
    ============================================================ */
 .page { min-height: 100vh; padding-top: clamp(7rem, 16vh, 11rem); padding-bottom: clamp(4rem, 8vh, 7rem); }
 .page-back, .detail-back {
-  font-family: var(--ff-serif); font-size: 1.05rem; color: var(--muted);
+  font-family: var(--ff-text); font-size: 1.05rem; color: var(--muted);
   display: inline-block; margin-bottom: clamp(3rem, 8vh, 6rem);
 }
 .page-title, .detail-name {
@@ -333,14 +354,16 @@ a.row:hover { opacity: 0.55; }
   line-height: 0.95;
   letter-spacing: 0.03em;
 }
-.detail-tagline { margin-top: 1.5rem; font-family: var(--ff-serif); font-size: clamp(1.2rem, 2vw, 1.7rem); color: var(--muted); max-width: 34ch; }
+.detail-tagline { margin-top: 1.5rem; font-family: var(--ff-text); font-size: clamp(1.2rem, 2vw, 1.7rem); color: var(--muted); max-width: 34ch; }
 .detail-meta { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem 2.5rem; color: var(--faint); font-size: 1rem; }
 .detail-body { max-width: 40rem; padding: clamp(3rem, 8vh, 6rem) 0; }
 .detail-body p { margin: 0 0 1.4rem; }
 .detail-body p:last-child { margin-bottom: 0; color: var(--muted); }
-.detail-visual { margin: clamp(2.5rem, 6vh, 5rem) 0; border: 1px solid var(--line); overflow: hidden; background: #fff; }
+.detail-visual { margin: clamp(2.5rem, 6vh, 5rem) 0; border: 1px solid var(--line); overflow: hidden; background: var(--bg); }
 .detail-visual img { width: 100%; display: block; filter: grayscale(1); transition: filter 0.5s var(--ease); }
 .detail-visual:hover img { filter: none; }
+.detail-visual--logo { display: flex; justify-content: center; padding: clamp(3rem, 9vw, 7rem) clamp(2rem, 6vw, 5rem); }
+.detail-visual--logo img { width: min(100%, 26rem); }
 .detail-gallery {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -350,7 +373,7 @@ a.row:hover { opacity: 0.55; }
 .detail-gallery .detail-visual {
   margin: 0;
   display: flex; align-items: center; justify-content: center;
-  background: #fff;
+  background: var(--bg);
 }
 .detail-gallery .detail-visual img { width: auto; max-width: 100%; max-height: 74vh; object-fit: contain; }
 .detail-visual-glyph {
@@ -455,13 +478,17 @@ a.row:hover { opacity: 0.55; }
   .row-name { font-size: clamp(2.6rem, 2.6vw, 3.4rem); }
   .work-name-txt { font-size: clamp(3.1rem, 3vw, 4.2rem); }
   .page-title, .detail-name { font-size: clamp(8rem, 8vw, 11rem); }
-  .certs { grid-template-columns: repeat(4, 1fr); }
+  .certs { grid-template-columns: repeat(5, 1fr); }
 }
 
 /* ---- print: a recruiter hitting Cmd+P gets something sane - */
 @media print {
   .nav, .work-preview { display: none !important; }
-  body { font-size: 11pt; background: #fff; }
+  :root {
+    --bg: #fff; --ink: #000;
+    --muted: rgba(0, 0, 0, 0.64); --faint: rgba(0, 0, 0, 0.42); --line: rgba(0, 0, 0, 0.16);
+  }
+  body { font-size: 11pt; background: #fff; color: #000; }
   .hero { min-height: auto; padding: 2rem 0; }
   .section-pad, .block { padding: 1.25rem 0; }
   .work-grid { grid-template-columns: 1fr; }

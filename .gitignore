@@ -2,3 +2,8 @@ node_modules/
 dist/
 .DS_Store
 *.local
+
+# Gaber font build artefacts
+gaber-font/.venv/
+gaber-font/__pycache__/
+gaber-font/preview.png

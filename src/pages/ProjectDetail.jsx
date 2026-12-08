@@ -1,12 +1,8 @@
 import { useEffect } from 'react'
 import { Link, useParams, useNavigate } from 'react-router-dom'
 import { projects } from '../data/projects.js'
-import feynmanScreenshot from '../../assets/feynman_screenshot.png'
 
 function Visual({ project }) {
-  if (project.id === 'feynman') {
-    return <div className="detail-visual"><img src={feynmanScreenshot} alt="Feynman" /></div>
-  }
   if (project.images && project.images.length) {
     return (
       <div className="detail-gallery">
@@ -17,7 +13,8 @@ function Visual({ project }) {
     )
   }
   if (project.image) {
-    return <div className="detail-visual"><img src={project.image} alt={project.name} /></div>
+    const cls = project.logo ? 'detail-visual detail-visual--logo' : 'detail-visual'
+    return <div className={cls}><img src={project.image} alt={project.name} /></div>
   }
   return <div className="detail-visual"><div className="detail-visual-glyph">{project.name}</div></div>
 }

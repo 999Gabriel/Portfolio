@@ -11,8 +11,8 @@ export default function About() {
           underneath.
         </p>
         <p className="dim">
-          Currently building Feynman — an adaptive AI learning agent — as my
-          Diplomarbeit.
+          Most recently: an AI innovation internship at ATSP in Innsbruck,
+          building Claude-powered tools inside SAP.
         </p>
       </div>
     </section>

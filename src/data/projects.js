@@ -1,4 +1,4 @@
-import feynmanImg from '../../assets/feynman_logo.png'
+import atspImg from '../../assets/atsp-logo-light.svg'
 import winwareImg from '../../assets/1_winware.png'
 import cervelinguaImg from '../../assets/CerveLingua.png'
 import culinaImg from '../../assets/Culina_logo.png'
@@ -10,16 +10,17 @@ import oebbImg from '../../assets/oebb.png'
 
 export const projects = [
   {
-    id: 'feynman',
-    name: 'Feynman',
-    tagline: 'An adaptive AI agent that actually learns who you are.',
-    description: 'Local-first AI learning companion with persistent memory. Feynman maintains a structured model of you — your strengths, weak spots, learning style — and personalizes every session.',
-    longDescription: 'Built with a multi-agent architecture and runs entirely on your machine. My Diplomarbeit at HTL Anichstraße, co-authored with Rojat Camgöz.',
-    stack: ['Python', 'FastAPI', 'Anthropic Claude API', 'HTML/CSS/JS'],
-    github: 'https://github.com/999Gabriel/Feynman',
-    image: feynmanImg,
-    year: '2026 — 2027',
-    category: 'AI · Diplomarbeit',
+    id: 'atsp',
+    name: 'ATSP',
+    tagline: 'Claude-powered tools inside SAP.',
+    description: 'Software engineering internship at ATSP GmbH in Innsbruck, August to September 2026. I wrote ABAP and worked in SAP on the Inno team, exploring how AI can improve the custom SAP products ATSP builds for its customers.',
+    longDescription: 'I built two tools inside SAP on the Anthropic Claude API. The first writes the documentation for a development and exports it as HTML, ready to paste into the project’s Confluence space. The second writes ABAP unit tests for a chosen class and saves them straight into the SAP system through one of ATSP’s own function modules.',
+    stack: ['ABAP', 'SAP', 'Anthropic Claude API', 'ABAP Unit', 'Confluence'],
+    github: null,
+    image: atspImg,
+    logo: true,
+    year: '2026',
+    category: 'Internship · SAP × AI',
     featured: true,
   },
   {
